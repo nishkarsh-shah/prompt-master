@@ -14,7 +14,7 @@
 
 <p align="center"><a href="#install">Install</a> · <a href="#commands">Commands</a> · <a href="#presets">Presets</a> · <a href="#models-it-recommends">Models</a> · <a href="#good-to-know">Good to know</a></p>
 
-https://github.com/user-attachments/assets/9bbe621f-aff3-4116-a27e-9cd47a12f054
+https://github.com/user-attachments/assets/834f8d63-40e0-4b5c-962a-ceb10b0b49c7
 
 ## Install
 
@@ -22,9 +22,15 @@ Pick the app you use. The commands are the same in both editions.
 
 ### Claude and Claude Code
 
-<a href="https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory"><img src="assets/add-to-claude.svg" alt="Add Prompt Master to Claude" width="300" height="48"></a>
+<a href="https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip"><img src="assets/download-claude-zip.svg" alt="Download the Prompt Master zip for Claude" width="300" height="48"></a>
 
-Sign in, click **Add**, then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account, and it updates itself when a new version is out.
+Prompt Master is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory), but the listing is one version behind (1.0.1) while 1.1.0 is in review. The zip is 1.1.0, so use it for now.
+
+1. Download the zip above.
+2. In Claude, open **Settings → Capabilities** and turn on **Create and edit files**.
+3. Go to **Settings → Plugins → Browse plugins**, click **Add**, choose **Upload plugin**, and pick the zip.
+
+Then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account. Zip uploads don't update themselves, so type `pm update` now and then to check for a newer version. More detail is on the [install page](docs/install.md#claude-upload-the-zip).
 
 ### ChatGPT
 
@@ -128,7 +134,7 @@ Simple edits, like a rename or a typo fix, always get the lightest model.
 | --- | --- |
 | **Updating** | Directory installs update themselves. For a zip, download the new one and upload it again. Terminal installs: see the [install page](docs/install.md). |
 | **Your plan** | It can't see your plan, so mention it, like `ep: I'm on the Free plan, …`. Otherwise the Claude edition assumes Pro or Max. |
-| **Privacy** | It doesn't collect, store or send anything. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
+| **Privacy** | It doesn't collect, store or send anything you type. Only `pm update` goes online, to check GitHub for a newer version. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
 
 Want to change what it recommends, or add a preset? See [Customize](docs/customize.md).
 
