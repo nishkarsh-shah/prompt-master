@@ -1,6 +1,6 @@
 # Other ways to install
 
-The quickest install is the button in the [README](../README.md#install). This page is for everything else: a zip upload, the terminal, team plans and updates.
+The quickest install is in the [README](../README.md#install). This page has the same zip steps in more detail, plus the terminal, team plans and updates.
 
 [← Back to the README](../README.md)
 
@@ -11,7 +11,7 @@ The quickest install is the button in the [README](../README.md#install). This p
 
 | Your situation | Go to |
 | --- | --- |
-| The directory link doesn't work, or you're on mobile | [Claude: upload the zip](#claude-upload-the-zip) |
+| You're on mobile, or want the newest version | [Claude: upload the zip](#claude-upload-the-zip) |
 | You use Claude Code with an API key, or want it without Claude chat | [Claude Code: terminal](#claude-code-terminal) |
 | You want Codex without `$skill-installer` | [Codex: terminal](#codex-terminal) |
 | You're on a Team, Enterprise or workspace plan | [Team and workspace plans](#team-and-workspace-plans) |
@@ -23,7 +23,7 @@ The quickest install is the button in the [README](../README.md#install). This p
 
 Works on the web, desktop and mobile apps.
 
-1. Download [`prompt-master-claude.zip`](https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip).
+1. Download [`prompt-master-claude.zip`](https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip).
 2. In **Settings → Capabilities**, turn on **Create and edit files**.
 3. Go to **Settings → Plugins → Browse plugins**, click **Add**, choose **Upload plugin**, and pick the zip.
 
@@ -45,14 +45,14 @@ mkdir -p ~/.claude/skills && ln -sfn ~/prompt-master/claude/plugin/skills/prompt
 Mac or Linux:
 
 ```bash
-mkdir -p ~/.claude/skills && curl -fsSL -o /tmp/prompt-master-claude.zip https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip && unzip -o /tmp/prompt-master-claude.zip -d ~/.claude/skills
+mkdir -p ~/.claude/skills && curl -fsSL -o /tmp/prompt-master-claude.zip https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip && unzip -o /tmp/prompt-master-claude.zip -d ~/.claude/skills
 ```
 
 Windows (PowerShell):
 
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Invoke-WebRequest https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip -OutFile "$env:TEMP\prompt-master-claude.zip"
+Invoke-WebRequest https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip -OutFile "$env:TEMP\prompt-master-claude.zip"
 Expand-Archive "$env:TEMP\prompt-master-claude.zip" -DestinationPath "$HOME\.claude\skills" -Force
 ```
 

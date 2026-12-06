@@ -1,12 +1,12 @@
 # Privacy policy
 
-Effective date: 21 November 2026
+Effective date: 7 December 2026
 
 This policy covers Prompt Master, a skill and plugin for Claude made by Nishkarsh Shah. The other edition on the GitHub page works the same way.
 
 ## What Prompt Master is
 
-Prompt Master is a set of written instructions, one `SKILL.md` file. It has no code, scripts, hooks, MCP servers, connectors or servers of its own.
+Prompt Master is a set of written instructions in a `SKILL.md` file, plus one small script, `scripts/update_check.py`, used only by `pm update`. It has no hooks, MCP servers, connectors or servers of its own.
 
 ## Data it collects, stores or sends
 
@@ -14,7 +14,8 @@ None. Prompt Master:
 
 - doesn't collect, store or log anything you type
 - doesn't send data to the author or to any third party
-- has no network access, analytics, tracking or cookies
+- has no analytics, tracking or cookies
+- goes online only when you type `pm update`: it makes one request to github.com for the public list of releases and sends nothing you typed. GitHub sees that request under its own privacy policy.
 - keeps nothing between chats. Follow-up commands such as `pm again` and `pm undo` only use what is already in the current chat.
 
 ## How your text is handled
