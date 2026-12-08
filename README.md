@@ -24,7 +24,7 @@ Pick the app you use. The commands are the same in both editions.
 
 <a href="https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip"><img src="assets/download-claude-zip.svg" alt="Download the Prompt Master zip for Claude" width="300" height="48"></a>
 
-Prompt Master is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory), but the listing is one version behind (1.0.1) while 1.1.0 is in review. The zip is 1.1.0, so use it for now.
+Prompt Master is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory), but the listing is still on 1.0.1 while an update is in review. The zip is the newest version (1.2.0), so use it for now.
 
 1. Download the zip above.
 2. In Claude, open **Settings → Capabilities** and turn on **Create and edit files**.
@@ -74,7 +74,7 @@ Installed? Try the [commands](#commands) next, or type `pm help`.
 
 | You type | You get |
 | --- | --- |
-| `ep: <task>` | A model and effort recommendation for the task as you wrote it |
+| `ep: <task>` | A model and effort recommendation for the task as you wrote it. List several tasks to get one for each |
 | `ep claude: <task>` | Claude edition only: the same, plus a short Claude Code plan, plan mode and subagent advice |
 | `ep codex: <task>` | ChatGPT edition only: the same, plus a short Codex plan and subagent advice |
 | `pm pick: <rough prompt>` | The rewrite, then a model and effort recommendation for it (no answer) |

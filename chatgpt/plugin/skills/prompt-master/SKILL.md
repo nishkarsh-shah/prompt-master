@@ -141,6 +141,23 @@ More careful: <model> · <effort>
 
 Except for `ep codex:`, always keep the `Chat:` line directly under the first line, since Chat users choose their own model. Add no tradeoff text to Faster or More careful, no Set it line, and no other lines.
 
+**Several tasks (`ep:` only).** If the text holds two or more separate tasks, written any way (lines, bullets, numbers or one sentence), score each on its own, overrides included. Separate means each makes sense without the others. Steps of one job ("add a toggle, save the setting, test it") are one task, and so is anything you're unsure about. For several tasks, replace the block above with this one: tasks grouped under their model and effort, lightest first, each named in 6 words or fewer, with no Why, Faster or More careful lines.
+
+```
+⚙ Recommended for 3 tasks
+
+Luna · Low
+- Fix the README typo
+
+Sol · Medium
+- Add a dark mode toggle
+
+Astra · Extra High
+- Design the payments database
+
+Chat: choose a model of your liking, use the effort shown
+```
+
 For `ep codex:` leave out the `Chat:` line, and append **only** the following, inside the same code block, after a blank line:
 
 ```
