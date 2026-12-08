@@ -112,6 +112,23 @@ Set it: pick the model in the selector, then set Effort (in Claude Code, type /m
 
 If a recommended model isn't on the user's plan, name the nearest one in the Set it line. Never print this note itself.
 
+**Several tasks (`ep:` only).** If the text holds two or more separate tasks, written any way (lines, bullets, numbers or one sentence), score each on its own, overrides included. Separate means each makes sense without the others. Steps of one job ("add a toggle, save the setting, test it") are one task, and so is anything you're unsure about. For several tasks, replace the block above with this one: tasks grouped under their model and effort, lightest first, each named in 6 words or fewer, with no Why, Faster or More careful lines.
+
+```
+⚙ Recommended for 3 tasks
+
+Haiku · low
+- Fix the README typo
+
+Sonnet · medium
+- Add a dark mode toggle
+
+Opus (or Fable) · extra high
+- Design the payments database
+
+Set it: pick the model in the selector, then set Effort.
+```
+
 `ep claude:` uses the same block, with `Set it: type /model in Claude Code and pick the model and effort.`, then adds exactly these three bullets inside the same code block:
 
 ```
