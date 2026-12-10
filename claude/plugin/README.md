@@ -6,9 +6,9 @@ Type `pm:` before a rough prompt. Prompt Master rewrites it into a clearer one, 
 
 New to these words? The **model** is which Claude answers: Haiku, Sonnet or Opus, from lightest to strongest. The **effort level** is how hard it thinks before replying: low, medium, high, extra high or max.
 
-## Start here
+## Getting started
 
-1. Open a new chat after installing. An older chat keeps the instructions it already loaded. In Claude Code, start a new session or run `/reload-plugins`.
+1. Open a new chat after adding Prompt Master. An older chat keeps the instructions it already loaded. In Claude Code, start a new session or run `/reload-plugins`.
 2. Type `pm help` to see every command with examples.
 3. Type `pm:` before a rough prompt, like the example below. `Pm:` works too.
 
@@ -18,9 +18,7 @@ In Claude Code you can also run it by name with `/prompt-master:prompt-master`.
 
 You type:
 
-```text
-pm: help me email my professor for an extension on my essay
-```
+> pm: help me email my professor for an extension on my essay
 
 It rewrites your prompt:
 
@@ -60,6 +58,6 @@ Prompt Master doesn't collect, store or send any data. It works only on the text
 
 ## More
 
-Full documentation and other install options: https://github.com/nishkarsh-shah/prompt-master
+Full documentation is on the Prompt Master GitHub page, nishkarsh-shah/prompt-master.
 
 MIT licensed.

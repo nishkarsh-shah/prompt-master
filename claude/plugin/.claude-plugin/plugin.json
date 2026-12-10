@@ -16,10 +16,5 @@
     "writing",
     "study"
   ],
-  "homepage": "https://github.com/nishkarsh-shah/prompt-master",
-  "repository": "https://github.com/nishkarsh-shah/prompt-master",
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/nishkarsh-shah/prompt-master#readme",
-  "privacyPolicyUrl": "https://github.com/nishkarsh-shah/prompt-master/blob/main/claude/plugin/PRIVACY.md",
-  "supportUrl": "https://github.com/nishkarsh-shah/prompt-master/issues"
+  "icon": "./.claude-plugin/icon.png"
 }
