@@ -34,8 +34,8 @@
     ],
     "websiteURL": "https://github.com/nishkarsh-shah/prompt-master",
     "supportURL": "https://github.com/nishkarsh-shah/prompt-master/issues",
-    "privacyPolicyURL": "https://github.com/nishkarsh-shah/prompt-master/blob/main-staging/chatgpt/plugin/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/nishkarsh-shah/prompt-master/blob/main-staging/chatgpt/plugin/TERMS.md",
+    "privacyPolicyURL": "https://github.com/nishkarsh-shah/prompt-master/blob/main/chatgpt/plugin/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/nishkarsh-shah/prompt-master/blob/main/chatgpt/plugin/TERMS.md",
     "defaultPrompt": [
       "pm help",
       "pm email: follow up with a client who hasn't replied in a week",

@@ -1,5 +1,3 @@
-![Prompt Master icon](images/logo.png)
-
 # Prompt Master
 
 **Rough prompt in, clear prompt out, plus a suggested model and effort level to run it.**
@@ -21,12 +19,12 @@ In Claude Code you can also run it by name with `/prompt-master:prompt-master`.
 You type:
 
 ```text
-pm: help me write a message asking my landlord to fix the heater
+pm: help me email my professor for an extension on my essay
 ```
 
 It rewrites your prompt:
 
-> Write a message to my landlord asking them to fix the heater in [my unit/address]. Briefly describe the problem: [what's wrong with the heater and since when]. Ask them to arrange a repair by [date] and to confirm a time that works. Keep the tone polite but firm, and short enough to send as a text or email.
+> Write a short, polite email to my professor asking for an extension on my essay, which is due [due date]. Give the reason in one sentence: [reason]. Ask whether I can submit it by [new date], and thank them for considering it.
 
 Then it answers that clearer prompt. Details you didn't give become `[placeholders]` instead of guesses.
 
@@ -35,7 +33,7 @@ Then it answers that clearer prompt. Details you didn't give become `[placeholde
 - `pm: <rough prompt>` gives a rewritten prompt, then the answer to it.
 - `pm only: <rough prompt>` gives only the rewritten prompt, in a copy-ready block.
 - `pm pick: <rough prompt>` gives the rewrite, then a model and effort recommendation for it.
-- `ep: <task>` gives a model and effort recommendation for the task as you wrote it.
+- `ep: <task>` gives a model and effort recommendation for the task as you wrote it. List several tasks to get one for each.
 - `ep claude: <task>` gives the same, plus a short Claude Code plan, plan mode and subagent advice.
 - `pm code:`, `pm email:`, `pm study:` and `pm research:` are presets that shape the rewrite for that kind of task.
 - `pm critique: <rough prompt>` gives a score out of 10, what's missing, and the one fix to make first.
@@ -47,11 +45,14 @@ You can also ask in plain words, such as "improve this prompt" or "which model s
 
 The picker scores how hard, broad, risky and vague the task is. Then it picks the model and the effort in two separate steps, so any model can pair with any effort. It only suggests: you choose the model and effort yourself.
 
-![Two-step picker for Claude. Step 1 picks Haiku, Sonnet or Opus from how hard and how big the task is. Step 2 picks low, medium, high or extra high effort from how hard, risky and unclear it is.](images/ladder.png)
+| Step | Based on | Score and result |
+| --- | --- | --- |
+| 1. Model | how hard and how big the task is | 0 to 1 Haiku, 2 to 6 Sonnet, 7 to 9 Opus |
+| 2. Effort | how hard, risky and unclear it is | 0 to 1 low, 2 to 4 medium, 5 to 7 high, 8 to 9 extra high |
 
 ## What it contains
 
-This plugin contains one skill, `skills/prompt-master/SKILL.md`. It is a set of instructions only: it has no scripts, hooks or MCP servers, and it doesn't fetch or send anything. The two images on this page are bundled with the plugin.
+This plugin contains one skill, `skills/prompt-master/SKILL.md`. It is a set of instructions only: it has no scripts, hooks or MCP servers, and it doesn't fetch or send anything.
 
 ## Privacy
 

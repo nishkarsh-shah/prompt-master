@@ -28,7 +28,7 @@ Prompt Master is provided "as is", without warranty of any kind. To the extent t
 
 ## Privacy
 
-See the [privacy policy](https://github.com/nishkarsh-shah/prompt-master/blob/main-staging/chatgpt/plugin/PRIVACY.md).
+See the [privacy policy](https://github.com/nishkarsh-shah/prompt-master/blob/main/chatgpt/plugin/PRIVACY.md).
 
 ## Changes
 

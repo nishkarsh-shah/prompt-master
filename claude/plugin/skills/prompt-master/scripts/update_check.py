@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 
 VERSION = "1.2.0"
 FEED = "https://github.com/nishkarsh-shah/prompt-master/releases.atom"
-PAGE = "https://github.com/nishkarsh-shah/prompt-master/tree/main-staging#install"
+PAGE = "https://github.com/nishkarsh-shah/prompt-master#install"
 NS = {"a": "http://www.w3.org/2005/Atom"}
 
 
