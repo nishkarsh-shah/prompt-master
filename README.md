@@ -22,15 +22,9 @@ Pick the app you use. The commands are the same in both editions.
 
 ### Claude and Claude Code
 
-<a href="https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip"><img src="assets/download-claude-zip.svg" alt="Download the Prompt Master zip for Claude" width="300" height="48"></a>
+<a href="https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory"><img src="assets/add-to-claude.svg" alt="Add Prompt Master to Claude" width="300" height="48"></a>
 
-Prompt Master is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory), but the listing is still on 1.0.1 while an update is in review. The zip is the newest version (1.2.0), so use it for now.
-
-1. Download the zip above.
-2. In Claude, open **Settings → Capabilities** and turn on **Create and edit files**.
-3. Go to **Settings → Plugins → Browse plugins**, click **Add**, choose **Upload plugin**, and pick the zip.
-
-Then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account. Zip uploads don't update themselves, so type `pm update` now and then to check for a newer version. More detail is on the [install page](docs/install.md#claude-upload-the-zip).
+Sign in, click **Add**, then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account, and it updates itself when a new version is out. To upload a file instead, see [other ways to install](docs/install.md#claude-upload-the-zip).
 
 ### ChatGPT
 
