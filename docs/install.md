@@ -23,7 +23,7 @@ The quickest install is in the [README](../README.md#install). This page has the
 
 Works on the web, desktop and mobile apps.
 
-1. Download [`prompt-master-claude.zip`](https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip).
+1. Download [`prompt-master-claude.zip`](https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip).
 2. In **Settings → Capabilities**, turn on **Create and edit files**.
 3. Go to **Settings → Plugins → Browse plugins**, click **Add**, choose **Upload plugin**, and pick the zip.
 
@@ -36,7 +36,7 @@ Claude Code only gets your Claude chat installs when you sign in with a Claude a
 **Option 1: link the repo** (Mac or Linux, needs git). Updates with one `git pull`.
 
 ```bash
-git clone -b main-staging https://github.com/nishkarsh-shah/prompt-master.git ~/prompt-master
+git clone https://github.com/nishkarsh-shah/prompt-master.git ~/prompt-master
 mkdir -p ~/.claude/skills && ln -sfn ~/prompt-master/claude/plugin/skills/prompt-master ~/.claude/skills/prompt-master
 ```
 
@@ -45,14 +45,14 @@ mkdir -p ~/.claude/skills && ln -sfn ~/prompt-master/claude/plugin/skills/prompt
 Mac or Linux:
 
 ```bash
-mkdir -p ~/.claude/skills && curl -fsSL -o /tmp/prompt-master-claude.zip https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip && unzip -o /tmp/prompt-master-claude.zip -d ~/.claude/skills
+mkdir -p ~/.claude/skills && curl -fsSL -o /tmp/prompt-master-claude.zip https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip && unzip -o /tmp/prompt-master-claude.zip -d ~/.claude/skills
 ```
 
 Windows (PowerShell):
 
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Invoke-WebRequest https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip -OutFile "$env:TEMP\prompt-master-claude.zip"
+Invoke-WebRequest https://github.com/nishkarsh-shah/prompt-master/raw/main/claude/prompt-master-claude.zip -OutFile "$env:TEMP\prompt-master-claude.zip"
 Expand-Archive "$env:TEMP\prompt-master-claude.zip" -DestinationPath "$HOME\.claude\skills" -Force
 ```
 
@@ -61,7 +61,7 @@ Expand-Archive "$env:TEMP\prompt-master-claude.zip" -DestinationPath "$HOME\.cla
 **Option 1: link the repo** (Mac or Linux, needs git). If you already cloned it for Claude Code, skip the first line.
 
 ```bash
-git clone -b main-staging https://github.com/nishkarsh-shah/prompt-master.git ~/prompt-master
+git clone https://github.com/nishkarsh-shah/prompt-master.git ~/prompt-master
 mkdir -p ~/.agents/skills && ln -sfn ~/prompt-master/chatgpt/prompt-master ~/.agents/skills/prompt-master
 ```
 
@@ -70,14 +70,14 @@ mkdir -p ~/.agents/skills && ln -sfn ~/prompt-master/chatgpt/prompt-master ~/.ag
 Mac or Linux:
 
 ```bash
-mkdir -p ~/.agents/skills && curl -fsSL -o /tmp/prompt-master-chatgpt.zip https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/chatgpt/prompt-master-chatgpt.zip && unzip -o /tmp/prompt-master-chatgpt.zip -d ~/.agents/skills
+mkdir -p ~/.agents/skills && curl -fsSL -o /tmp/prompt-master-chatgpt.zip https://github.com/nishkarsh-shah/prompt-master/raw/main/chatgpt/prompt-master-chatgpt.zip && unzip -o /tmp/prompt-master-chatgpt.zip -d ~/.agents/skills
 ```
 
 Windows (PowerShell):
 
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
-Invoke-WebRequest https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/chatgpt/prompt-master-chatgpt.zip -OutFile "$env:TEMP\prompt-master-chatgpt.zip"
+Invoke-WebRequest https://github.com/nishkarsh-shah/prompt-master/raw/main/chatgpt/prompt-master-chatgpt.zip -OutFile "$env:TEMP\prompt-master-chatgpt.zip"
 Expand-Archive "$env:TEMP\prompt-master-chatgpt.zip" -DestinationPath "$HOME\.agents\skills" -Force
 ```
 

@@ -1,7 +1,7 @@
 {
   "name": "prompt-master",
   "version": "1.2.0",
-  "description": "Turns rough prompts into clear ones and recommends the model and effort level to run them. Type pm: before a prompt. Works for code, email, study and research.",
+  "description": "Rewrites a rough prompt into a clear one and answers it, or tells you which Claude model and effort level to use. Presets shape the rewrite for code, email, study and research prompts. Type pm help to see every command.",
   "author": {
     "name": "Nishkarsh Shah"
   },
@@ -14,12 +14,20 @@
     "model-selection",
     "effort-level",
     "writing",
-    "study"
+    "study",
+    "prompt-optimizer",
+    "prompt-writing",
+    "prompt-templates",
+    "claude-code",
+    "model-recommendation",
+    "coding",
+    "email",
+    "research",
+    "productivity"
   ],
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://github.com/nishkarsh-shah/prompt-master",
   "repository": "https://github.com/nishkarsh-shah/prompt-master",
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/nishkarsh-shah/prompt-master#readme",
   "privacyPolicyUrl": "https://github.com/nishkarsh-shah/prompt-master/blob/main/claude/plugin/PRIVACY.md",
   "supportUrl": "https://github.com/nishkarsh-shah/prompt-master/issues"
 }

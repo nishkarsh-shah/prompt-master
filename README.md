@@ -22,19 +22,13 @@ Pick the app you use. The commands are the same in both editions.
 
 ### Claude and Claude Code
 
-<a href="https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/claude/prompt-master-claude.zip"><img src="assets/download-claude-zip.svg" alt="Download the Prompt Master zip for Claude" width="300" height="48"></a>
+<a href="https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory"><img src="assets/add-to-claude.svg" alt="Add Prompt Master to Claude" width="300" height="48"></a>
 
-Prompt Master is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory), but the listing is still on 1.0.1 while an update is in review. The zip is the newest version (1.2.0), so use it for now.
-
-1. Download the zip above.
-2. In Claude, open **Settings → Capabilities** and turn on **Create and edit files**.
-3. Go to **Settings → Plugins → Browse plugins**, click **Add**, choose **Upload plugin**, and pick the zip.
-
-Then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account. Zip uploads don't update themselves, so type `pm update` now and then to check for a newer version. More detail is on the [install page](docs/install.md#claude-upload-the-zip).
+Sign in, click **Add**, then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account, and it updates itself when a new version is out. To upload a file instead, see [other ways to install](docs/install.md#claude-upload-the-zip).
 
 ### ChatGPT
 
-1. [Download the skill zip](https://github.com/nishkarsh-shah/prompt-master/raw/main-staging/chatgpt/prompt-master-chatgpt.zip).
+1. [Download the skill zip](https://github.com/nishkarsh-shah/prompt-master/raw/main/chatgpt/prompt-master-chatgpt.zip).
 2. Open [chatgpt.com/skills](https://chatgpt.com/skills), click **Add → Upload a skill** and pick the zip.
 
 Upload it once in your browser, and it works in Chat and Work. Codex needs its [own install](#codex). Menus differ by plan and change often: if you don't see **Upload a skill**, your plan or workspace may not allow it.
@@ -46,10 +40,10 @@ Codex has its own install, separate from ChatGPT. Do it once and it works in all
 In Codex, type:
 
 ```text
-$skill-installer install https://github.com/nishkarsh-shah/prompt-master/tree/main-staging/chatgpt/prompt-master
+$skill-installer install https://github.com/nishkarsh-shah/prompt-master/tree/main/chatgpt/prompt-master
 ```
 
-Or, in the ChatGPT desktop app, open **Plugins → Add → Add a marketplace**, enter `nishkarsh-shah/prompt-master` with Git ref `main-staging`, then install Prompt Master from it.
+Or, in the ChatGPT desktop app, open **Plugins → Add → Add a marketplace**, enter `nishkarsh-shah/prompt-master`, then install Prompt Master from it.
 
 > [!TIP]
 > **Link not working, or on a team plan?** See [other ways to install](docs/install.md): zip upload, terminal, updates and admin settings.
@@ -134,7 +128,7 @@ Simple edits, like a rename or a typo fix, always get the lightest model.
 | --- | --- |
 | **Updating** | Directory installs update themselves. For a zip, download the new one and upload it again. Terminal installs: see the [install page](docs/install.md). |
 | **Your plan** | It can't see your plan, so mention it, like `ep: I'm on the Free plan, …`. Otherwise the Claude edition assumes Pro or Max. |
-| **Privacy** | It doesn't collect, store or send anything you type. Only `pm update` goes online, to check GitHub for a newer version. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
+| **Privacy** | It doesn't collect, store or send anything you type. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
 
 Want to change what it recommends, or add a preset? See [Customize](docs/customize.md).
 
