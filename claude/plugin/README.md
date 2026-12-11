@@ -31,7 +31,7 @@ Then it answers that clearer prompt. Details you didn't give become `[placeholde
 - `pm: <rough prompt>` gives a rewritten prompt, then the answer to it.
 - `pm only: <rough prompt>` gives only the rewritten prompt, in a copy-ready block.
 - `pm pick: <rough prompt>` gives the rewrite, then a model and effort recommendation for it.
-- `ep: <task>` gives a model and effort recommendation for the task as you wrote it. List several tasks to get one for each.
+- `ep: <task>` gives a model and effort recommendation for the task as you wrote it.
 - `ep claude: <task>` gives the same, plus a short Claude Code plan, plan mode and subagent advice.
 - `pm code:`, `pm email:`, `pm study:` and `pm research:` are presets that shape the rewrite for that kind of task.
 - `pm critique: <rough prompt>` gives a score out of 10, what's missing, and the one fix to make first.
