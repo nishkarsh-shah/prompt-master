@@ -109,8 +109,6 @@ Set it: pick the model in the selector, then set Effort (in Claude Code, type /m
 
 If a recommended model isn't on the user's plan, name the nearest one in the Set it line. Never print this note itself.
 
-**Several tasks (`ep:` only).** If the text holds two or more separate tasks, written any way (lines, bullets, numbers or one sentence), score each on its own, overrides included. Separate means each makes sense without the others. Steps of one job ("add a toggle, save the setting, test it") are one task, and so is anything you're unsure about. For several tasks, keep the same single code block but change what is inside: first the line `⚙ Recommended for <n> tasks`, then each model and effort on its own line (for example `Haiku · low`) with its tasks under it as `- ` lines, lightest first, each task named in 6 words or fewer, a blank line between groups, then the Set it line. No Why, Faster or More careful lines.
-
 `ep claude:` uses the same block, with `Set it: type /model in Claude Code and pick the model and effort.`, then adds exactly these three bullets inside the same code block:
 
 ```
