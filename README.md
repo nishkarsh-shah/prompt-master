@@ -128,7 +128,7 @@ Simple edits, like a rename or a typo fix, always get the lightest model.
 | --- | --- |
 | **Updating** | Directory installs update themselves. For a zip, download the new one and upload it again. Terminal installs: see the [install page](docs/install.md). |
 | **Your plan** | It can't see your plan, so mention it, like `ep: I'm on the Free plan, …`. Otherwise the Claude edition assumes Pro or Max. |
-| **Privacy** | It doesn't collect, store or send anything you type. Only `pm update` goes online, to check GitHub for a newer version. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
+| **Privacy** | It doesn't collect, store or send anything you type. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
 
 Want to change what it recommends, or add a preset? See [Customize](docs/customize.md).
 
