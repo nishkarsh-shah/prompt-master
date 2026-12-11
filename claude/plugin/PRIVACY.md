@@ -33,4 +33,4 @@ Any change to this policy will be made in this file, in the public repository, w
 
 ## Contact
 
-Questions about this policy: open an issue on the Prompt Master GitHub page (nishkarsh-shah/prompt-master).
+Questions about this policy: open an issue at https://github.com/nishkarsh-shah/prompt-master/issues

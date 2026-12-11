@@ -28,14 +28,29 @@ Then it answers that clearer prompt. Details you didn't give become `[placeholde
 
 ## Commands
 
-- `pm: <rough prompt>` gives a rewritten prompt, then the answer to it.
-- `pm only: <rough prompt>` gives only the rewritten prompt, in a copy-ready block.
-- `pm pick: <rough prompt>` gives the rewrite, then a model and effort recommendation for it.
-- `ep: <task>` gives a model and effort recommendation for the task as you wrote it. List several tasks to get one for each.
-- `ep claude: <task>` gives the same, plus a short Claude Code plan, plan mode and subagent advice.
-- `pm code:`, `pm email:`, `pm study:` and `pm research:` are presets that shape the rewrite for that kind of task.
-- `pm critique: <rough prompt>` gives a score out of 10, what's missing, and the one fix to make first.
-- `pm help` lists every command, with examples.
+**Make a prompt better**
+
+| You type | You get |
+| --- | --- |
+| `pm: <rough prompt>` | A rewritten prompt, then the answer to it |
+| `pm only: <rough prompt>` | Only the rewritten prompt, in a copy-ready block |
+| `pm code:` `pm email:` `pm study:` `pm research:` | Add one of these words after `pm` to shape the rewrite for that kind of task. Example: `pm email: tell my manager I'll be late` |
+
+**Choose a model**
+
+| You type | You get |
+| --- | --- |
+| `ep: <task>` | A model and effort recommendation for the task as you wrote it. List several tasks to get one for each |
+| `ep claude: <task>` | The same, plus a short Claude Code plan, plan mode and subagent advice |
+| `pm pick: <rough prompt>` | The rewrite, then a model and effort recommendation for it (no answer) |
+
+**Check a prompt**
+
+| You type | You get |
+| --- | --- |
+| `pm critique: <rough prompt>` | A score out of 10, what's missing, and the one fix to make first (no rewrite) |
+
+Stuck? Type **`pm help`** for every command, with examples.
 
 You can also ask in plain words, such as "improve this prompt" or "which model should I use for this?".
 

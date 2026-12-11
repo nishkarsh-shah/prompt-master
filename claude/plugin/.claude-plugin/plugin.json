@@ -14,7 +14,20 @@
     "model-selection",
     "effort-level",
     "writing",
-    "study"
+    "study",
+    "prompt-optimizer",
+    "prompt-writing",
+    "prompt-templates",
+    "claude-code",
+    "model-recommendation",
+    "coding",
+    "email",
+    "research",
+    "productivity"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/nishkarsh-shah/prompt-master",
+  "repository": "https://github.com/nishkarsh-shah/prompt-master",
+  "privacyPolicyUrl": "https://github.com/nishkarsh-shah/prompt-master/blob/main/claude/plugin/PRIVACY.md",
+  "supportUrl": "https://github.com/nishkarsh-shah/prompt-master/issues"
 }
