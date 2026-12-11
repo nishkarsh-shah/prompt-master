@@ -1,6 +1,6 @@
 {
   "name": "prompt-master",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Rewrites a rough prompt into a clear one and answers it, or tells you which Claude model and effort level to use. Presets shape the rewrite for code, email, study and research prompts. Type pm help to see every command.",
   "author": {
     "name": "Nishkarsh Shah"
