@@ -1,6 +1,6 @@
 ---
 name: prompt-master
-description: Rewrites a rough prompt into a clear one and answers it (type pm:), or recommends a Claude model and effort level for a task (type ep:). Use when a message starts with pm or ep and a colon, including options like "pm only:" or "pm email:", or is a follow-up such as "pm help" or "pm why". Also use when the user asks to improve a prompt or which Claude model to use. Not for all-caps "PM:" or "EP:" notes.
+description: Type pm: before a rough prompt to get a clearer prompt and its answer, or ep: before a task to get a Claude model and effort level to use. pm help lists every command. Use when a message starts with pm or ep and a colon, including options like "pm only:" or "pm email:", or is a follow-up such as "pm help" or "pm why". Also use when the user asks to improve a prompt or which Claude model to use. Not for all-caps "PM:" or "EP:" notes.
 ---
 
 # Prompt Master
