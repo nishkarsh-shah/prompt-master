@@ -36,7 +36,7 @@ When clarification is needed, output **only** the following boxed-style block (n
 
 1. <question> (suggested: <default>)
 
-Reply with your answers, or **go** to use my suggestions.
+Reply with your answers, or go to use my suggestions.
 ```
 
 Treat `go` or `defaults` as acceptance of **all** suggested defaults. Treat a substantive response directly following the clarification block as the user's answers, even without a command prefix. Fill supplied answers, use suggested defaults for unspecified answers only when the user writes `go`/`defaults` (or explicitly accepts them), and otherwise use best available context or ask for a truly essential missing item without repeating answered questions. Then rewrite the **original** draft and continue in the **original command mode** (`pm:` also answers; `pm code:` uses code preset, etc.). Do not treat `go` as a new unrelated prompt. See section 6 for other reply aliases.

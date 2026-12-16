@@ -28,10 +28,9 @@ Sign in, click **Add**, then type `pm help` in a new chat. Claude Code gets it t
 
 ### ChatGPT
 
-1. [Download the skill zip](https://github.com/nishkarsh-shah/prompt-master/raw/main/chatgpt/prompt-master-chatgpt.zip).
-2. Open [chatgpt.com/skills](https://chatgpt.com/skills), click **Add → Upload a skill** and pick the zip.
+<a href="https://chatgpt.com/plugins/plugins_6b07d60640f88191b737eb9ddd1f2daa"><img src="assets/add-to-chatgpt.svg" alt="Add Prompt Master to ChatGPT" width="300" height="48"></a>
 
-Upload it once in your browser, and it works in Chat and Work. Codex needs its [own install](#codex). Menus differ by plan and change often: if you don't see **Upload a skill**, your plan or workspace may not allow it.
+Sign in, click **Install plugin**, then type `pm help` in a new chat. To upload a file instead, see [other ways to install](docs/install.md#chatgpt-upload-the-zip).
 
 ### Codex
 

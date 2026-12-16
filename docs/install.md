@@ -12,6 +12,7 @@ The quickest install is in the [README](../README.md#install). This page has the
 | Your situation | Go to |
 | --- | --- |
 | You're on mobile, or want the newest version | [Claude: upload the zip](#claude-upload-the-zip) |
+| You want to upload the ChatGPT skill yourself | [ChatGPT: upload the zip](#chatgpt-upload-the-zip) |
 | You use Claude Code with an API key, or want it without Claude chat | [Claude Code: terminal](#claude-code-terminal) |
 | You want Codex without `$skill-installer` | [Codex: terminal](#codex-terminal) |
 | You're on a Team, Enterprise or workspace plan | [Team and workspace plans](#team-and-workspace-plans) |
@@ -28,6 +29,13 @@ Works on the web, desktop and mobile apps.
 3. Go to **Settings → Plugins → Browse plugins**, click **Add**, choose **Upload plugin**, and pick the zip.
 
 It also shows up in Claude Code when you sign in there with the same account.
+
+## ChatGPT: upload the zip
+
+1. [Download the skill zip](https://github.com/nishkarsh-shah/prompt-master/raw/main/chatgpt/prompt-master-chatgpt.zip).
+2. Open [chatgpt.com/skills](https://chatgpt.com/skills), click **Add → Upload a skill** and pick the zip.
+
+Upload it once in your browser, and it works in Chat and Work. Codex needs its own install. Menus differ by plan and change often: if you don't see **Upload a skill**, your plan or workspace may not allow it.
 
 ## Claude Code: terminal
 

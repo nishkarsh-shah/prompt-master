@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Prompt Master",
     "shortDescription": "Rewrite prompts, pick a model",
-    "longDescription": "Prompt Master rewrites a rough prompt into a clear one, shows you the rewrite, then answers it. For anyone who writes prompts in a hurry: students, people writing emails at work, and developers using Codex.\n\nType pm: before a prompt, or a preset like pm email: or pm study:. Type ep: before a task to get a model and effort recommendation. Type pm help to see every command.\n\nIt gives advice only, keeps no data, and its model picks are a rule of thumb you can always override.",
+    "longDescription": "Prompt Master rewrites a rough prompt into a clear one, shows you the rewrite, then answers it. For anyone who writes prompts in a hurry: students, people writing emails at work, and developers using Codex.\n\nType pm: before a prompt, or a preset like pm email: or pm study:. Type ep: before a task to get a model and effort recommendation. Type pm help to see every command.\n\nIt has no code of its own, keeps no data, and its model picks are a rule of thumb you can always override.",
     "developerName": "Nishkarsh Shah",
     "category": "Productivity",
     "capabilities": [

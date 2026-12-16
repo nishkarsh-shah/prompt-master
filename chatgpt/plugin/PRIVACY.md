@@ -1,8 +1,8 @@
 # Privacy policy
 
-Effective date: 25 November 2026
+Effective date: 16 December 2026
 
-This policy covers Prompt Master, a skill and plugin for ChatGPT and Codex made by Nishkarsh Shah. The other edition on the GitHub page works the same way.
+This policy covers Prompt Master, a skill and plugin for ChatGPT and Codex made by Nishkarsh Shah.
 
 ## What Prompt Master is
 
@@ -22,10 +22,6 @@ None. Prompt Master:
 Prompt Master works only on the text you type in a chat. That text is processed by the AI app you are using, under that app's own privacy policy, which for ChatGPT and Codex is OpenAI's. The author of Prompt Master never receives it.
 
 When a draft contains passwords, API keys, or card or ID numbers, Prompt Master is instructed to replace them with `[redacted]` in the rewritten prompt.
-
-## Children
-
-Prompt Master is not made for users under 18.
 
 ## Changes
 
