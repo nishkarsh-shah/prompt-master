@@ -6,6 +6,8 @@
 
 <p align="center"><b>Turn a rough prompt into a clear one, and get a model and effort recommendation.</b></p>
 
+<p align="center">10,000+ installs from Claude's plugin directory</p>
+
 <p align="center">
   <a href="LICENSE"><img src="assets/badge-license.svg" alt="MIT license" width="186" height="32"></a>
   <a href="#claude-and-claude-code"><img src="assets/badge-claude.svg" alt="Works with Claude" width="186" height="32"></a>
