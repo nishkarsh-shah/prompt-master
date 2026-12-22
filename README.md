@@ -6,9 +6,7 @@
 
 <p align="center"><b>Turn a rough prompt into a clear one, and get a model and effort recommendation.</b></p>
 
-<p align="center">10,000+ installs from Claude's plugin directory</p>
-
-<p align="center">Got an idea? <a href="https://github.com/nishkarsh-shah/prompt-master/discussions/3">Tell me what to add next</a></p>
+<p align="center">10,000+ installs from Claude's plugin directory · Got an idea? <a href="https://github.com/nishkarsh-shah/prompt-master/discussions/3">Tell me what to add next</a></p>
 
 <p align="center">
   <a href="LICENSE"><img src="assets/badge-license.svg" alt="MIT license" width="186" height="32"></a>
@@ -18,23 +16,23 @@
 
 <p align="center"><a href="#install">Install</a> · <a href="#commands">Commands</a> · <a href="#presets">Presets</a> · <a href="#models-it-recommends">Models</a> · <a href="#good-to-know">Good to know</a></p>
 
-https://github.com/user-attachments/assets/834f8d63-40e0-4b5c-962a-ceb10b0b49c7
+https://github.com/user-attachments/assets/1c5ed080-6931-4cf9-bd04-465262b258f8
 
 ## Install
 
-Pick the app you use. The commands are the same in both editions.
+Pick the app you use. The main commands are the same in both editions.
 
 ### Claude and Claude Code
 
 <a href="https://claude.ai/customize/plugins/id/49a4e159-eae9-429b-89f6-4a1df0919c73%40anthropic-plugin-directory?via=directory"><img src="assets/add-to-claude.svg" alt="Add Prompt Master to Claude" width="300" height="48"></a>
 
-Sign in, click **Add**, then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account, and it updates itself when a new version is out. To upload a file instead, see [other ways to install](docs/install.md#claude-upload-the-zip).
+Sign in, click **Add**, then type `pm help` in a new chat. Claude Code gets it too when you sign in with the same account, and it updates itself when a new version is out.
 
 ### ChatGPT
 
 <a href="https://chatgpt.com/plugins/plugins_6b07d60640f88191b737eb9ddd1f2daa"><img src="assets/add-to-chatgpt.svg" alt="Add Prompt Master to ChatGPT" width="300" height="48"></a>
 
-Sign in, click **Install plugin**, then type `pm help` in a new chat. To upload a file instead, see [other ways to install](docs/install.md#chatgpt-upload-the-zip).
+Sign in, click **Install plugin**, then type `pm help` in a new chat.
 
 ### Codex
 
@@ -46,10 +44,8 @@ In Codex, type:
 $skill-installer install https://github.com/nishkarsh-shah/prompt-master/tree/main/chatgpt/prompt-master
 ```
 
-Or, in the ChatGPT desktop app, open **Plugins → Add → Add a marketplace**, enter `nishkarsh-shah/prompt-master`, then install Prompt Master from it.
-
 > [!TIP]
-> **Link not working, or on a team plan?** See [other ways to install](docs/install.md): zip upload, terminal, updates and admin settings.
+> **Want to upload a file instead, link not working, or on a team plan?** See [other ways to install](docs/install.md): zip upload, terminal, desktop app, updates and admin settings.
 
 Installed? Try the [commands](#commands) next, or type `pm help`.
 
@@ -65,7 +61,7 @@ Installed? Try the [commands](#commands) next, or type `pm help`.
 | --- | --- |
 | `pm: <rough prompt>` | A rewritten prompt, then the answer to it |
 | `pm only: <rough prompt>` | Only the rewritten prompt, in a copy-ready block |
-| `pm code:` `pm email:` `pm study:` `pm research:` | Add one of these words after `pm` to shape the rewrite for that kind of task. Example: `pm email: tell my manager I'll be late` |
+| `pm critique: <rough prompt>` | A score out of 10, what's missing, and the one fix to make first (no rewrite) |
 
 **Choose a model**
 
@@ -75,12 +71,6 @@ Installed? Try the [commands](#commands) next, or type `pm help`.
 | `ep claude: <task>` | Claude edition only: the same, plus a short Claude Code plan, plan mode and subagent advice |
 | `ep codex: <task>` | ChatGPT edition only: the same, plus a short Codex plan and subagent advice |
 | `pm pick: <rough prompt>` | The rewrite, then a model and effort recommendation for it (no answer) |
-
-**Check a prompt**
-
-| You type | You get |
-| --- | --- |
-| `pm critique: <rough prompt>` | A score out of 10, what's missing, and the one fix to make first (no rewrite) |
 
 Stuck? Type **`pm help`** for every command, with examples.
 
@@ -103,11 +93,11 @@ Example: `pm email: follow up with a client who hasn't replied in a week`
 
 ## Models it recommends
 
-Not sure which model to use? `ep:` looks at how hard, big, risky and unclear your task is, and how easy a mistake would be to miss. Then it suggests a model and an effort level in two separate steps, so any model can pair with any effort. It's a rule of thumb, not a tested formula, so treat it as a starting point. You always choose.
+Not sure which model to use? `ep:` suggests a model and an effort level for your task in two separate steps, so any model can pair with any effort. It's a rule of thumb, not a tested formula: you always choose.
 
 <img src="assets/ladder.svg" alt="Two-step picker. Step 1, model, from how hard and how big the task is. Claude: score 0 to 1 Haiku, 2 to 6 Sonnet, 7 to 9 Opus. ChatGPT and Codex: 0 to 1 Luna, 2 to 3 Terra, 4 to 6 Sol, 7 to 9 Astra. Step 2, effort, from how hard the task is and how much a mistake would hurt, same for both: low or light for easy tasks, medium for most daily work, high when it is hard or costly if wrong, extra high when it is big, hard and high stakes." width="100%" height="470">
 
-Simple edits, like a rename or a typo fix, always get the lightest model. Most daily work gets medium effort.
+Simple edits, like a rename or a typo fix, always get the lightest model.
 
 **Models checked: December 2026**, against Anthropic's and OpenAI's current guides.
 
@@ -119,30 +109,24 @@ Simple edits, like a rename or a typo fix, always get the lightest model. Most d
 
 | Topic | What to know |
 | --- | --- |
-| **Quick questions** | If key details are missing, it asks up to three questions first. Reply **go** to use its suggestions. `pm only:`, `pm pick:` and `ep` never ask: they use `[placeholders]`. |
+| **Quick questions** | If key details are missing, it asks up to three questions. Reply **go** to use its suggestions. `pm only:`, `pm pick:` and `ep:` never ask. |
 | **Follow-ups** | After a `pm:` answer, type `pm again`, `pm why` or `pm undo`. |
-| **Capital letters** | `pm:` and `Pm:` both work, for phone keyboards. All-caps `PM:` is ignored, so notes like "PM: standup" don't start it. |
+| **Capital letters** | `Pm:` works too. All-caps `PM:` is ignored, so notes like "PM: standup" don't start it. |
 | **Plain asks** | In Claude, "improve this prompt" or "which model should I use?" works without `pm`. |
-| **Advice only** | It never switches models or starts subagents for you. You choose. |
 | **ChatGPT Chat** | Set the suggested effort and use whichever model you like. The model it names is for Work and Codex. |
-| **Language** | The rewrite uses the same language as your draft. |
 
 ### Updates, plans and privacy
 
 | Topic | What to know |
 | --- | --- |
-| **Updating** | Directory installs update themselves. For a zip, download the new one and upload it again. Terminal installs: see the [install page](docs/install.md). |
-| **Your plan** | It can't see your plan, so mention it, like `ep: I'm on the Free plan, …`. Otherwise the Claude edition assumes Pro or Max. |
-| **Privacy** | It doesn't collect, store or send anything you type. Please don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
+| **Updating** | Directory installs update themselves. For a zip or terminal install, see [updating](docs/install.md#updating). |
+| **Your plan** | It can't see your plan, so mention it: `ep: I'm on the Free plan, …`. The Claude edition otherwise assumes Pro or Max. |
+| **Privacy** | It doesn't collect, store or send anything you type. Don't paste real passwords or keys. [Privacy policy](claude/plugin/PRIVACY.md) |
 
 Want to change what it recommends, or add a preset? See [Customize](docs/customize.md).
 
 ## Credits
 
-Both editions were built by Nishkarsh Shah with Claude.
+Both editions were built by Nishkarsh Shah with Claude. MIT licensed, see [LICENSE](LICENSE).
 
 A community edition for Muse, built on this project, is available in [MaximusMaxxx’s fork](https://github.com/MaximusMaxxx/prompt-master-muse/tree/c5e413d/muse/prompt-master). I haven’t tested or reviewed it.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
