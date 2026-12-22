@@ -56,12 +56,12 @@ You can also ask in plain words, such as "improve this prompt" or "which model s
 
 ## Which model it suggests
 
-The picker scores how hard, broad, risky and vague the task is. Then it picks the model and the effort in two separate steps, so any model can pair with any effort. It only suggests: you choose the model and effort yourself.
+The picker scores how hard, broad, risky and vague the task is, and how easy a mistake would be to miss. Then it picks the model and the effort in two separate steps, so any model can pair with any effort. It only suggests: you choose the model and effort yourself.
 
 | Step | Based on | Score and result |
 | --- | --- | --- |
 | 1. Model | how hard and how big the task is | 0 to 1 Haiku, 2 to 6 Sonnet, 7 to 9 Opus |
-| 2. Effort | how hard, risky and unclear it is | 0 to 1 low, 2 to 4 medium, 5 to 7 high, 8 to 9 extra high |
+| 2. Effort | how hard it is, and how much a mistake would hurt | low for easy tasks, medium for most daily work, high when it's hard or a mistake would cost you, extra high for big, hard tasks with severe risk |
 
 ## What it contains
 

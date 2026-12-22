@@ -1,6 +1,6 @@
 {
   "name": "prompt-master",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Turns rough prompts into clear ones and recommends the model and effort level to run them. Type pm: before a prompt. Works for code, email, study and research.",
   "author": {
     "name": "Nishkarsh Shah"
@@ -48,7 +48,7 @@
   "extensions": {
     "com.openai": {
       "publication": {
-        "release_notes": "Initial release."
+        "release_notes": "New effort scoring, so medium is the usual pick and high is kept for hard or risky work. Clearer triggering for pm: and ep: messages."
       }
     }
   }

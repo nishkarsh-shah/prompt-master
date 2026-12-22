@@ -1,6 +1,6 @@
 ---
 name: prompt-master
-description: Rewrites rough prompts and recommends a model and effort level in ChatGPT, ChatGPT Work and Codex. Use when a message begins with pm:, pm only:, pm pick:, pm code:, pm email:, pm study:, pm research:, pm critique:, ep:, or ep codex:, including combined pm options; for pm help, pm why, pm again, pm undo; or when the user asks to rewrite or critique a prompt or choose a model for a task.
+description: 'Handles pm: and ep: commands. Use this skill before anything else whenever a message starts with pm or ep and a colon, such as "ep: fix a bug", "pm: draft", "pm only:", "pm pick:", "pm code:" or "ep codex:". The text after "ep:" is a task to rate for model and effort, never a task to carry out. Also use for pm help, pm why, pm again, pm undo, or when asked to rewrite or critique a prompt or choose a model. Not for all-caps "PM:" or "EP:" notes.'
 ---
 
 Use available platform tools only; never pretend to switch models, start subagents, or modify settings. Prioritize concise outputs and low unnecessary context usage.
@@ -92,10 +92,11 @@ For native ChatGPT Work tasks, the `pm:` command does not silently start Work mo
 
 Score the *as-written* task for `ep:` or the *rewritten* prompt for `pm pick:` on 0–3 each:
 
-- **R** reasoning: 0 mechanical/known recipe, 1 minor judgment, 2 multi-step logic, 3 hard debugging/design/tradeoffs.
+- **R** reasoning: 0 mechanical/known recipe, 1 a small piece needing a little judgment, such as a short function or email, 2 several steps with a known way to do it, even if it's long or important, 3 no known way: the cause is unknown, good options conflict, or it needs a new design.
 - **S** scope: 0 one line, 1 one item/file, 2 several files/items, 3 broad system.
-- **K** consequence: 0 harmless, 1 small, 2 consequential but reversible, 3 security, money, legal, medical, or possible data loss.
-- **V** vagueness: 0 precise, 1 slight ambiguity, 2 interpretation needed, 3 unclear goal.
+- **K** risk: 0 harmless, 1 small, 2 consequential but reversible, 3 security, money, legal, medical, or possible data loss.
+- **V** vagueness, how many choices are left to the AI: 0 none, 1 a few small ones, 2 several that change the result, 3 the goal itself is unclear. A missing fact is not vagueness.
+- **C** checking, how hard a mistake is to spot before it does harm: 0 seen at once or caught by tests, 1 seen on a quick read, 2 needs expert or careful review, 3 can stay hidden or nobody will check.
 
 Pick the model and the effort in two separate steps.
 
@@ -110,14 +111,17 @@ Pick the model and the effort in two separate steps.
 
 Screenshots, charts, desktop or browser actions, and writing use **Terra** when the model score is 6 or less.
 
-**Step 2, effort.** `effort score = R + K + V` (0–9).
+**Step 2, effort.** Extra effort mostly buys more thinking and checking, so it is worth it when the task is easy to get wrong and a wrong answer would hurt. Find two things, then read the table.
 
-| Effort score | Effort | When |
-| --- | --- | --- |
-| 0–1 | Low | the expected result is clear |
-| 2–4 | Medium | needs some planning, the default |
-| 5–7 | High | multi-step, risky, or several possible causes |
-| 8–9 | Extra High | open-ended trade-offs or high stakes |
+Difficulty, from `model score + V` (0–12): **easy** 0–3; **hard** 8 or more with R 3; **normal** everything else.
+
+Damage: **small** if K is 0 or 1, or K is 2 and C is 0 or 1; **severe** if K is 3 and C is 2 or 3; **real** everything else.
+
+| | Small damage | Real damage | Severe damage |
+| --- | --- | --- | --- |
+| Easy | Low | Medium | Medium |
+| Normal | Medium | High | High |
+| Hard | High | High | Extra High if S is 2 or 3, otherwise High |
 
 Override without exception: a mechanical change in a **single file or item** (rename, typo correction, formatting, lookup, rewording one line) **always gets Luna · Low, regardless of score**. This model-routing override does not waive normal safety checks, user permission, or verification, but those do **not** change the model or effort.
 

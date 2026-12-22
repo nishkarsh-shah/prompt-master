@@ -8,6 +8,8 @@
 
 <p align="center">10,000+ installs from Claude's plugin directory</p>
 
+<p align="center">Got an idea? <a href="https://github.com/nishkarsh-shah/prompt-master/discussions/3">Tell me what to add next</a></p>
+
 <p align="center">
   <a href="LICENSE"><img src="assets/badge-license.svg" alt="MIT license" width="186" height="32"></a>
   <a href="#claude-and-claude-code"><img src="assets/badge-claude.svg" alt="Works with Claude" width="186" height="32"></a>
@@ -101,11 +103,13 @@ Example: `pm email: follow up with a client who hasn't replied in a week`
 
 ## Models it recommends
 
-Not sure which model to use? `ep:` looks at how hard, big, risky and unclear your task is, then suggests a model and an effort level in two separate steps, so any model can pair with any effort. It's a rule of thumb, not a tested formula, so treat it as a starting point. You always choose.
+Not sure which model to use? `ep:` looks at how hard, big, risky and unclear your task is, and how easy a mistake would be to miss. Then it suggests a model and an effort level in two separate steps, so any model can pair with any effort. It's a rule of thumb, not a tested formula, so treat it as a starting point. You always choose.
 
-<img src="assets/ladder.svg" alt="Two-step picker. Step 1, model, from how hard and how big the task is. Claude: score 0 to 1 Haiku, 2 to 6 Sonnet, 7 to 9 Opus. ChatGPT and Codex: 0 to 1 Luna, 2 to 3 Terra, 4 to 6 Sol, 7 to 9 Astra. Step 2, effort, from how hard, risky and unclear the task is, same for both: 0 to 1 low or light, 2 to 4 medium, 5 to 7 high, 8 to 9 extra high." width="100%" height="470">
+<img src="assets/ladder.svg" alt="Two-step picker. Step 1, model, from how hard and how big the task is. Claude: score 0 to 1 Haiku, 2 to 6 Sonnet, 7 to 9 Opus. ChatGPT and Codex: 0 to 1 Luna, 2 to 3 Terra, 4 to 6 Sol, 7 to 9 Astra. Step 2, effort, from how hard the task is and how much a mistake would hurt, same for both: low or light for easy tasks, medium for most daily work, high when it is hard or costly if wrong, extra high when it is big, hard and high stakes." width="100%" height="470">
 
-Simple edits, like a rename or a typo fix, always get the lightest model.
+Simple edits, like a rename or a typo fix, always get the lightest model. Most daily work gets medium effort.
+
+**Models checked: December 2026**, against Anthropic's and OpenAI's current guides.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" height="27"></p>
 

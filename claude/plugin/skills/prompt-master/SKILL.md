@@ -66,7 +66,7 @@ Reply with the rewritten prompt in one fenced code block (four backticks if the 
 
 ## 6. Model picker (`ep:`, `ep claude:` and `pm pick:`)
 
-Score the task (for `pm pick:`, the **rewritten** prompt; for `ep:` and `ep claude:`, the task as written), 0-3 each: **reasoning** (0 lookup, format, rename, typo fix, reword, or any mechanical change with a known recipe; 1 small edit needing a little judgment; 2 multi-step logic, 3 hard debugging, design or subtle trade-offs), **scope** (0 one line, 1 one file or item, 2 a few, 3 many or a whole system), **risk** (0 harmless, 1 minor, 2 annoying if wrong, 3 money, security, legal, medical or data loss), **vagueness** (0 precise, 1 minor gaps, 2 needs interpretation, 3 unclear goal).
+Score the task (for `pm pick:`, the **rewritten** prompt; for `ep:` and `ep claude:`, the task as written), 0-3 each: **reasoning** (0 lookup, format, rename, typo fix, reword, or any mechanical change with a known recipe; 1 a small piece needing a little judgment, such as a short function or email; 2 several steps with a known way to do it, even if it's long or important; 3 no known way: the cause is unknown, good options conflict, or it needs a new design), **scope** (0 one line, 1 one file or item, 2 a few, 3 many or a whole system), **risk** (0 harmless, 1 minor, 2 annoying if wrong, 3 money, security, legal, medical or data loss), **vagueness** (how many choices are left to the AI: 0 none, 1 a few small ones, 2 several that change the result, 3 the goal itself is unclear; a missing fact is not vagueness), **checking** (how hard a mistake is to spot before it does harm: 0 seen at once or caught by tests, 1 seen on a quick read, 2 needs expert or careful review, 3 can stay hidden or nobody will check).
 
 Pick the model and the effort in two separate steps.
 
@@ -78,16 +78,19 @@ Pick the model and the effort in two separate steps.
 | 2-6 | Sonnet | clear, well-scoped tasks and everyday coding |
 | 7-9 | Opus | hard debugging, research, design, work that needs judgment |
 
-Use Opus instead of Sonnet when vagueness is 2 or more, or risk is 3. If Sonnet would need extra high effort, recommend Opus · high instead. At model score 9, add `(or Fable)` after the model.
+Use Opus instead of Sonnet when vagueness is 2 or more, or risk is 3. At model score 9, add `(or Fable)` after the model.
 
-**Step 2, effort.** `effort score = reasoning + risk + vagueness` (0-9).
+**Step 2, effort.** Extra effort mostly buys more thinking and checking, so it is worth it when the task is easy to get wrong and a wrong answer would hurt. Find two things, then read the table.
 
-| Effort score | Effort |
-| --- | --- |
-| 0-1 | low |
-| 2-4 | medium |
-| 5-7 | high |
-| 8-9 | extra high |
+Difficulty, from `model score + vagueness`: **easy** 0-3; **hard** 8 or more with reasoning 3; **normal** everything else.
+
+Damage: **small** if risk is 0 or 1, or risk is 2 and checking is 0 or 1; **severe** if risk is 3 and checking is 2 or 3; **real** everything else.
+
+| | Small damage | Real damage | Severe damage |
+| --- | --- | --- | --- |
+| Easy | low | medium | medium |
+| Normal | medium | high | high |
+| Hard | high | high | extra high if scope is 2 or 3, otherwise high |
 
 Override: a mechanical change in a single file or item (rename, typo fix, formatting, a lookup, rewording one line) is always Haiku · low, whatever the scores. Tuned for Pro and Max plans: recommend Opus only when the scores earn it. Never recommend max effort first; offer it only as More careful after Opus · extra high. If the user states another plan, adapt: on Free never recommend Opus (cap at Sonnet); on pay-per-token API go one effort step lower when the stakes are low. Faster is one effort step lower, or the next lighter model when effort is already low. More careful is one effort step higher, or the next stronger model when effort is already extra high (after Opus · extra high, it is Opus · max). Leave out a line when there is none. Always reply inside one code block (for `pm pick:`, put the rewrite alone in its own code block first, with no title and no `>` quote). Inside it, in this order: `⚙ Recommended: <model> · <effort>`; on the next line `Why: <one short sentence naming the main factor>`; a blank line; `* Faster: <model> · <effort> (lighter on your limits, may miss subtle issues)`; on the next line `* More careful: <model> · <effort> (slower, uses more of your limit)`; a blank line; then `Set it: pick the model in the selector, then set Effort (in Claude Code, type /model and pick the model and effort; extra high is xhigh there).`
 
