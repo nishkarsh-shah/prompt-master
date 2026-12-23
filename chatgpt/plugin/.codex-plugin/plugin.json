@@ -1,7 +1,7 @@
 {
   "name": "prompt-master",
-  "version": "1.3.0",
-  "description": "Turns rough prompts into clear ones and recommends the model and effort level to run them. Type pm: before a prompt. Works for code, email, study and research.",
+  "version": "1.3.2",
+  "description": "Prompt improver: rewrites and optimizes rough prompts, and recommends the model and effort level to run them. Type pm: before a prompt. Works for code, email, study and research.",
   "author": {
     "name": "Nishkarsh Shah"
   },
@@ -16,17 +16,21 @@
     "model-selection",
     "effort-level",
     "writing",
-    "study"
+    "study",
+    "prompt-optimizer",
+    "prompt-enhancer",
+    "prompt-writing",
+    "productivity"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Prompt Master",
-    "shortDescription": "Rewrite prompts, pick a model",
-    "longDescription": "Prompt Master rewrites a rough prompt into a clear one, shows you the rewrite, then answers it. For anyone who writes prompts in a hurry: students, people writing emails at work, and developers using Codex.\n\nType pm: before a prompt, or a preset like pm email: or pm study:. Type ep: before a task to get a model and effort recommendation. Type pm help to see every command.\n\nIt has no code of its own, keeps no data, and its model picks are a rule of thumb you can always override.",
+    "shortDescription": "Improve prompts, pick a model",
+    "longDescription": "Prompt Master is a prompt improver. It rewrites a rough prompt into a clear one, shows you the rewrite, then answers it. Use it to improve, optimize or score your prompts. For anyone who writes prompts in a hurry: students, people writing emails at work, and developers using Codex.\n\nType pm: before a prompt, or a preset like pm email: or pm study:. Type ep: before a task to get a model and effort recommendation. Type pm help to see every command.\n\nIt has no code of its own, keeps no data, and its model picks are a rule of thumb you can always override.",
     "developerName": "Nishkarsh Shah",
     "category": "Productivity",
     "capabilities": [
-      "Rewrite rough prompts into clear ones",
+      "Improve and rewrite rough prompts",
       "Recommend a model and effort level",
       "Presets for code, email, study and research",
       "Score a prompt out of 10",
@@ -48,7 +52,7 @@
   "extensions": {
     "com.openai": {
       "publication": {
-        "release_notes": "New effort scoring, so medium is the usual pick and high is kept for hard or risky work. Clearer triggering for pm: and ep: messages."
+        "release_notes": "Fixes pm and ep commands not triggering in ChatGPT Work. The skill now follows the same rules and command table as the Claude version."
       }
     }
   }
