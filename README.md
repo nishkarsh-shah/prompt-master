@@ -6,7 +6,7 @@
 
 <p align="center"><b>Turn a rough prompt into a clear one, and get a model and effort recommendation.</b></p>
 
-<p align="center">10,000+ installs from Claude's plugin directory · Got an idea? <a href="https://github.com/nishkarsh-shah/prompt-master/discussions/3">Tell me what to add next</a></p>
+<p align="center">15,000+ installs from Claude's plugin directory · Got an idea? <a href="https://github.com/nishkarsh-shah/prompt-master/discussions/3">Tell me what to add next</a></p>
 
 <p align="center">
   <a href="LICENSE"><img src="assets/badge-license.svg" alt="MIT license" width="186" height="32"></a>
